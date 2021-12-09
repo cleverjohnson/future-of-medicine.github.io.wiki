@@ -2,4 +2,4 @@
 
 ### ******Artificial Intelligence will not replace physicians. However, physicians who use Artificial Intelligence will replace those who do not******
 
-Thank you
+
